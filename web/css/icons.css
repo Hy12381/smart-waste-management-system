@@ -1,0 +1,47 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+
+/* 编辑按钮 */
+.btn-edit i::before {
+    content: "\f044"; /* 编辑图标 */
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+}
+
+/* 删除按钮 */
+.btn-delete i::before {
+    content: "\f2ed"; /* 删除图标 */
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+}
+
+/* 搜索图标 */
+.search-icon::before {
+    content: "\f002";
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+}
+
+/* 其他图标样式 */
+.btn-action {
+    padding: 0.5rem;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-action:hover {
+    transform: scale(1.1);
+}
+
+.btn-edit {
+    color: #0d6efd;
+}
+
+.btn-delete {
+    color: #dc3545;
+}
+
+.btn-action i {
+    font-size: 1.2rem;
+}
